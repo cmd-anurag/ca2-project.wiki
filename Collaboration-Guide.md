@@ -6,8 +6,8 @@ Each teammate must set up Git on their machine.
 
 ### Step 1: Clone the Repository (Only do this once)
 ```sh
-git clone https://github.com/cmd-anurag/miniature-fishstick.git
-cd miniature-fishstick
+git clone https://github.com/cmd-anurag/ca2-project.git
+cd ca2-project
 ```
 
 ### Step 2: Set Your Name and Email (Git needs this for commits)
