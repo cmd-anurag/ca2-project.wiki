@@ -4,10 +4,20 @@
 ## 1️⃣ Initial Setup (Only Done Once Per Person)
 Each teammate must set up Git on their machine.
 
-### Step 1: Clone the Repository (Only do this once)
+### Step 1: Create a project folder and clone the Repository (Only do this once)
+#### For Windows (Xampp is installed in C:\xampp)
 ```sh
-git clone https://github.com/cmd-anurag/ca2-project.git
+cd C:\xampp\htdocs
+mkdir ca2-project
 cd ca2-project
+git clone https://github.com/cmd-anurag/ca2-project.git .
+```
+#### For Linux 🐧
+```sh
+cd /opt/lampp/htdocs
+mkdir ca2-project
+cd ca2-project
+git clone https://github.com/cmd-anurag/ca2-project.git .
 ```
 
 ### Step 2: Set Your Name and Email (Git needs this for commits)
