@@ -82,6 +82,7 @@ Now, other teammates can review your code before merging.
 2. If no conflicts exist, click **"Merge Pull Request"** on GitHub.
 3. After merging, delete the old feature branch:
 ```sh
+git checkout main # Switch back to main
 git branch -d feature-branch-name  # Delete locally
 git push origin --delete feature-branch-name  # Delete on GitHub
 ```
